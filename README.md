@@ -1,5 +1,5 @@
 <!--
-  ssh1zuku profile README
+  ssh1zukku profile README
   Style: black / silver, colored stack icons.
 -->
 
@@ -20,13 +20,12 @@
 <!-- Colored brand badges: default shields colors, black label background for contrast -->
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-</div>
 
 ### ✦ Contact
 
@@ -35,6 +34,11 @@
 <!-- Telegram: black badge, silver text -->
 <a href="https://t.me/ssh1zukku">
   <img src="https://img.shields.io/badge/Telegram-ssh1zukku-000000?style=for-the-badge&logo=telegram&logoColor=e8e8e8&labelColor=1c1c1c" alt="Telegram" />
+</a>
+
+<!-- Discord: same style as Telegram -->
+<a href="https://discord.com/users/ssh1zukku">
+  <img src="https://img.shields.io/badge/Discord-ssh1zukku-000000?style=for-the-badge&logo=discord&logoColor=e8e8e8&labelColor=1c1c1c" alt="Discord" />
 </a>
 
 </div>
